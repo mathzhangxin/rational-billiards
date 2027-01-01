@@ -1,0 +1,24 @@
+name = "RationalBilliards"
+version = "0.1.0"
+defaultTargets = ["RationalBilliards"]
+allowNonModules = true
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+
+# Mathlib pinned to the same release as PaperLib.
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.37.0"
+
+# DeepMind "Formal Papers" shared library (Apache-2.0, AI-generated): strata of abelian
+# differentials, affine invariant measures, SL(2,R) action.  Pinned to a fixed commit.
+[[require]]
+name = "PaperLib"
+git = "https://github.com/google-deepmind/formal-papers"
+rev = "7f25530861ff70bbdf0eaaf1e2710275dd63c378"
+
+[[lean_lib]]
+name = "RationalBilliards"
